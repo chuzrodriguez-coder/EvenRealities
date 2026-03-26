@@ -1,0 +1,8 @@
+{
+  "package_id": "com.example.g2plugin",
+  "name": "My G2 Plugin",
+  "version": "1.0.0",
+  "description": "An Even Realities G2 plugin",
+  "author": "your-name",
+  "entrypoint": "index.html"
+}
